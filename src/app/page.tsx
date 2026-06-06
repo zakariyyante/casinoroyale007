@@ -26,8 +26,8 @@ export default async function Home({
   return (
     <div className="flex flex-col">
       <Hero 
-        headText={landingPage?.headText || "Best Online Casino Sites — June 2026"} 
-        headParagraph={landingPage?.headParagraph || "Discover the top-rated online casinos with exclusive bonuses."} 
+        headText={landingPage?.headText || "Premier Online Casino Platforms — June 2026"} 
+        headParagraph={landingPage?.headParagraph || "Explore top-tier online casinos featuring high-value bonuses."} 
       />
 
       <section id="brands" className="bg-background py-8">
@@ -38,16 +38,16 @@ export default async function Home({
       <section className="py-20 bg-panel/20 border-y border-border">
         <div className="container mx-auto px-4">
           <div className="mb-16 text-center">
-            <h2 className="text-3xl font-bold md:text-5xl mb-4">Why Trust <span className="text-primary">UKSpinFast</span>?</h2>
-            <p className="text-foreground/60 max-w-2xl mx-auto">We offer clear, evidence-based evaluations to assist you in discovering the most secure and high-quality gaming platforms.</p>
+            <h2 className="text-3xl font-bold md:text-5xl mb-4">Why Rely on <span className="text-primary">realukcasino</span>?</h2>
+            <p className="text-foreground/60 max-w-2xl mx-auto">We provide transparent, data-driven reviews to help you identify the safest and most rewarding gaming sites available.</p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             {[
-              { icon: ShieldCheck, title: "Licensed & Secure", desc: "Every casino we list is fully regulated and safe for players." },
-              { icon: Zap, title: "Fast Payouts", desc: "We prioritize brands that offer instant or same-day withdrawals." },
-              { icon: Award, title: "Exclusive Bonuses", desc: "Access special offers and promotions found nowhere else." },
-              { icon: Users, title: "Player Reviews", desc: "Real feedback from real players to guide your choice." }
+              { icon: ShieldCheck, title: "Regulated & Safe", desc: "Every casino we recommend is strictly monitored and secure for all users." },
+              { icon: Zap, title: "Quick Cashouts", desc: "We focus on platforms that provide rapid or same-day payment processing." },
+              { icon: Award, title: "Unique Promotions", desc: "Gain access to exclusive deals and rewards that aren't available elsewhere." },
+              { icon: Users, title: "Community Insights", desc: "Authentic testimonials from actual players to help inform your decision." }
             ].map((item, i) => (
               <div key={i} className="flex flex-col items-center text-center p-6 rounded-2xl bg-panel border border-border hover:border-primary/30 transition-all">
                 <div className="mb-4 p-3 rounded-full bg-primary/10 text-primary">
@@ -65,19 +65,19 @@ export default async function Home({
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto prose prose-invert">
-            <h2 className="text-3xl font-bold mb-6">Your Guide to the Best Online Casinos</h2>
+            <h2 className="text-3xl font-bold mb-6">Your Essential Guide to Top Online Casinos</h2>
             <p className="mb-4">
-              Selecting the ideal online casino can be overwhelming given the multitude of choices. At UKSpinFast, we streamline this search by offering in-depth analysis and the latest updates on the industry's premier platforms.
+              Finding the perfect online casino can be a challenge with so many options out there. At realukcasino, we simplify this process by providing thorough reviews and the latest news on the top platforms in the industry.
             </p>
-            <h3 className="text-2xl font-bold mb-4">What to Look for in an Online Casino</h3>
+            <h3 className="text-2xl font-bold mb-4">Key Features of a Great Online Casino</h3>
             <ul className="list-disc pl-6 mb-6 space-y-2 text-foreground/80">
-              <li><strong>Licensing:</strong> Always ensure the casino holds a valid and recognized license.</li>
-              <li><strong>Game Selection:</strong> Look for a wide variety of slots, table games, and live dealer options from top providers like NetEnt and Microgaming.</li>
-              <li><strong>Payment Methods:</strong> The best casinos offer multiple secure options, including credit cards, e-wallets like PayPal, and bank transfers.</li>
-              <li><strong>Customer Support:</strong> 24/7 support via live chat, email, or phone is crucial for a positive experience.</li>
+              <li><strong>Regulatory Approval:</strong> Always confirm that the casino possesses a legitimate and recognized operating license.</li>
+              <li><strong>Variety of Games:</strong> Seek out a broad range of slots, table games, and live dealer experiences from leading developers such as NetEnt and Microgaming.</li>
+              <li><strong>Secure Banking:</strong> The finest casinos provide various safe payment methods, including credit cards, digital wallets like PayPal, and direct bank transfers.</li>
+              <li><strong>Reliable Support:</strong> Round-the-clock assistance via live chat, email, or telephone is essential for a smooth gaming experience.</li>
             </ul>
             <p>
-              Our team of experts continuously monitors the market to ensure our recommendations remain accurate and beneficial for our users. Whether you're a seasoned player or new to the world of online gambling, we're here to help you play safely and responsibly.
+              Our expert team regularly checks the market to ensure our advice stays current and helpful for our visitors. Whether you're an experienced gambler or just starting out, we're dedicated to helping you play in a safe and responsible manner.
             </p>
           </div>
         </div>

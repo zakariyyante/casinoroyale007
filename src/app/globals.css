@@ -1,12 +1,12 @@
 @import "tailwindcss";
 
 @theme {
-  --color-background: #0F0D0B;
+  --color-background: #13040e;
   --color-foreground: #ffffff;
   --color-primary: #ff9900;
   --color-primary-foreground: #000000;
   --color-secondary: #2a1b12;
-  --color-secondary-foreground: #ffffff;
+  --color-secondary-foreground: #13040e;
   --color-accent: #ff9900;
   --color-accent-foreground: #000000;
   --color-panel: #1b1b1b;

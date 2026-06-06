@@ -43,9 +43,9 @@ const CookieConsent = () => {
             <ShieldCheck size={28} />
           </div>
           <div className="flex-grow space-y-2 text-center md:text-left">
-            <h3 className="text-lg font-bold text-foreground">Cookie & Privacy Settings</h3>
+            <h3 className="text-lg font-bold text-foreground">Privacy & Cookie Preferences</h3>
             <p className="text-sm text-foreground/60">
-              We use cookies to enhance your experience and analyze our traffic. By clicking "Accept All", you consent to our use of cookies in accordance with Google Consent Mode V2.
+              Our website utilizes cookies to improve your browsing experience and monitor site usage. By selecting "Accept All", you agree to our cookie policy as per Google Consent Mode V2 requirements.
             </p>
           </div>
           <div className="flex w-full flex-col gap-3 md:w-auto md:flex-row">

@@ -11,13 +11,13 @@ const Footer = () => {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
           <div className="flex flex-col gap-4">
             <Link href="/" className="flex items-center gap-3">
-              <img src="/ukspinfast_logo_transparent.png" alt="UKSpinFast Logo" className="h-20 w-auto" />
+              <img src="/realukcasino_icon_transparent.png" alt="realukcasino Logo" className="h-20 w-auto" />
               <span className="text-3xl font-bold tracking-tighter text-foreground">
-                UKSPINFAST
+                REALUKCASINO
               </span>
             </Link>
             <p className="text-sm text-foreground/60">
-              Your reliable guide for top-tier online casino evaluations and bonuses. We exclusively feature licensed and compliant brands.
+              Your trusted source for premium online casino reviews and exclusive promotional offers. We only partner with fully licensed and regulated operators.
             </p>
             <div className="flex items-center gap-2">
               <span className="rounded bg-red-600 px-2 py-1 text-xs font-bold text-white">18+</span>
@@ -39,17 +39,17 @@ const Footer = () => {
           <div className="flex flex-col gap-4">
             <h3 className="text-sm font-bold uppercase tracking-wider text-primary">Regulatory Compliance</h3>
             <p className="text-xs text-foreground/60">
-              Gambling can be addictive. Please play responsibly. If you or someone you know has a gambling problem, please visit the following support sites:
+              Betting can lead to addiction. We urge you to gamble with caution. If you or someone close to you is struggling with gambling, please reach out to these support organizations:
             </p>
           </div>
         </div>
 
         <div className="mt-12 border-t border-border pt-8 text-center flex flex-col items-center gap-6">
           <p className="text-[10px] text-foreground/40">
-            We do not offer gambling services. Offers subject to T&Cs. 18+.
+            We are not a gambling provider. All promotions are subject to terms and conditions. Strictly 18+.
           </p>
           <p className="text-xs text-foreground/40">
-          © {getCurrentYear()} ukspinfast.com. All rights reserved. Gambling is for 18+ only.
+          © {getCurrentYear()} realukcasino.com. All rights reserved. Gambling is strictly for individuals aged 18 and over.
         </p>
           <div className="flex flex-wrap justify-center gap-8 items-center grayscale opacity-50 hover:opacity-100 transition-opacity">
             <a href="https://www.begambleaware.org/" target="_blank" rel="noopener noreferrer" className="hover:grayscale-0 transition-all">

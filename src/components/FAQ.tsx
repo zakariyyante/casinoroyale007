@@ -6,20 +6,20 @@ import { cn } from "@/lib/utils";
 
 const faqs = [
   {
-    question: "How do we rank online casinos?",
-    answer: "Our ranking process is thorough and unbiased. We evaluate casinos based on their licensing, security measures, game variety, bonus fairness, payout speed, and customer support quality. Only casinos that meet our high standards make it to our list.",
+    question: "What is our method for rating online casinos?",
+    answer: "Our evaluation procedure is comprehensive and objective. We assess casinos by looking at their licensing, safety protocols, selection of games, bonus terms, speed of withdrawals, and the quality of their customer service. We only include platforms that satisfy our rigorous criteria.",
   },
   {
-    question: "Are these online casinos safe?",
-    answer: "Yes, all casinos listed on our site are fully licensed and regulated. This ensures they adhere to strict standards regarding player protection, fair gaming, and responsible gambling practices.",
+    question: "Is it safe to play at these online casinos?",
+    answer: "Yes, every casino featured on our platform is completely licensed and overseen by regulatory bodies. This guarantees that they follow strict rules concerning player safety, fairness in gaming, and responsible betting.",
   },
   {
-    question: "What is the best casino bonus available?",
-    answer: "The 'best' bonus depends on your playing style. Some players prefer large deposit matches, while others look for free spins or low wagering requirements. We clearly display the key terms for each bonus to help you make an informed choice.",
+    question: "How do I find the most suitable casino bonus?",
+    answer: "The ideal bonus varies based on how you like to play. Some users look for significant deposit matches, while others prefer bonus spins or minimal wagering conditions. We provide the essential details for each offer to assist you in making a knowledgeable decision.",
   },
   {
-    question: "Can I play on my mobile device?",
-    answer: "Absolutely. Modern online casinos are built with mobile players in mind. Most offer a seamless experience through your mobile browser, and many also provide dedicated apps for iOS and Android devices.",
+    question: "Is mobile gaming supported?",
+    answer: "Definitely. Contemporary online casinos are designed specifically for mobile users. Most provide a smooth experience via your phone's browser, and many also offer specialized applications for both iOS and Android.",
   },
 ];
 

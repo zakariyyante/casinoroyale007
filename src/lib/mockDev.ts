@@ -24,9 +24,9 @@ export interface ApiPageBrand {
 export const mockLandingPages: ApiLandingPage[] = [
   {
     id: "lp-1",
-    headText: "Top-Rated Online Casino Sites in the UK",
-    headParagraph: "Discover the top-rated online casinos. Safe, secure, and fully licensed. Get the best bonuses and start playing today!",
-    pageTitle: "Top Online Casinos | UKSpinFast",
+    headText: "Leading UK Online Casino Platforms",
+    headParagraph: "Explore the most highly-rated online casinos. Fully regulated, safe, and secure. Secure the finest bonuses and begin your gaming journey now!",
+    pageTitle: "Premier Online Casinos | realukcasino",
     isActive: true,
     order: 1,
   },

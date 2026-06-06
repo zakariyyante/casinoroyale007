@@ -3,33 +3,33 @@ export const dynamic = "force-dynamic";
 export default function TermsAndConditions() {
   return (
     <div className="container mx-auto px-4 py-20">
-      <h1 className="text-4xl font-bold mb-8">Terms and <span className="text-primary">Conditions</span></h1>
+      <h1 className="text-4xl font-bold mb-8">User <span className="text-primary">Agreement</span></h1>
       <div className="max-w-4xl prose prose-invert">
-        <p className="text-sm text-foreground/50 mb-8">Last Updated: June 2026</p>
+        <p className="text-sm text-foreground/50 mb-8">Last Revised: June 2026</p>
         
-        <h2 className="text-2xl font-bold mb-4">1. Acceptance of Terms</h2>
+        <h2 className="text-2xl font-bold mb-4">1. Agreement to Terms</h2>
         <p className="mb-6">
-          By using and browsing ukspinfast.com, you consent to these Terms and Conditions. If you disagree with any portion of these terms, please refrain from using our site.
+          By accessing and navigating realukcasino.com, you acknowledge and agree to abide by these Terms and Conditions. If you do not agree with any part of these provisions, we ask that you stop using our website immediately.
         </p>
 
-        <h2 className="text-2xl font-bold mb-4">2. Age Restriction</h2>
+        <h2 className="text-2xl font-bold mb-4">2. Minimum Age Requirement</h2>
         <p className="mb-6">
-          Access is strictly limited to individuals aged 18 and over. By continuing, you confirm you meet this age requirement. We strictly follow all gambling laws and regulations.
+          This website is exclusively for use by individuals who are at least 18 years old. By proceeding, you verify that you fulfill this age criteria. We adhere strictly to all relevant gambling legislation and rules.
         </p>
 
-        <h2 className="text-2xl font-bold mb-4">3. Affiliate Disclosure</h2>
+        <h2 className="text-2xl font-bold mb-4">3. Affiliate Relationship</h2>
         <p className="mb-6">
-          ukspinfast.com operates as an affiliate marketing platform. We may earn a commission from the casino brands featured on our site when you register through our links. This comes at no extra cost to you.
+          realukcasino.com functions as an affiliate marketing site. We may receive a referral fee from the casino operators showcased on our platform when you sign up using our provided links. This process involves no additional charges for you.
         </p>
 
-        <h2 className="text-2xl font-bold mb-4">4. No Gambling Services</h2>
+        <h2 className="text-2xl font-bold mb-4">4. Information Only</h2>
         <p className="mb-6">
-          We do not provide gambling services ourselves. We are an information and review platform. Any gambling you engage in is done on third-party websites, and you are subject to their terms and conditions.
+          We are not a gambling operator and do not offer betting services directly. Our site serves as a platform for information and reviews. Any wagering you perform takes place on external websites, where you will be governed by their specific terms and conditions.
         </p>
 
-        <h2 className="text-2xl font-bold mb-4">5. Limitation of Liability</h2>
+        <h2 className="text-2xl font-bold mb-4">5. Liability Disclaimer</h2>
         <p className="mb-6">
-          We strive to provide accurate information, but we cannot guarantee the completeness or accuracy of the content on our site. We are not liable for any losses incurred while gambling on third-party sites.
+          While we aim to offer precise information, we cannot ensure that all content on our site is entirely complete or correct. We hold no responsibility for any financial losses you may experience while betting on external platforms.
         </p>
       </div>
     </div>

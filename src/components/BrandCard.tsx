@@ -76,10 +76,10 @@ const BrandCard = ({ partner, order, isMobile: isMobileDevice }: BrandCardProps)
   const bonusText = partner.isBonusTextOverridden ? partner.overrideBonusText : partner.bonusText;
 
   return (
-    <div className="group relative mb-4 overflow-hidden rounded-2xl border border-border bg-panel transition-all hover:border-primary/50 hover:shadow-[0_0_20px_rgba(234,179,8,0.1)]">
+    <div className="group relative mb-4 overflow-hidden rounded-2xl border border-border bg-[#25061b] transition-all hover:border-primary/50 hover:shadow-[0_0_20px_rgba(234,179,8,0.1)]">
       {/* Desktop Layout */}
       <div className="hidden md:flex items-center gap-6 p-6">
-        <div className="relative h-44 w-44 flex-shrink-0 overflow-hidden rounded-xl bg-[#1a1510] p-4">
+        <div className="relative h-44 w-44 flex-shrink-0 overflow-hidden rounded-xl bg-[#25061b] p-4">
           <img
             src={getImageUrl(partner.logo)}
             alt={partner.name}
@@ -127,9 +127,9 @@ const BrandCard = ({ partner, order, isMobile: isMobileDevice }: BrandCardProps)
             target="_blank"
             rel="noopener noreferrer"
             onClick={handleCtaClick}
-            className="flex items-center justify-center gap-2 rounded-lg bg-[#800000] px-8 py-5 text-center font-bold text-[#00FFFF] transition-transform hover:scale-105 active:scale-95 shadow-lg]"
+            className="flex items-center justify-center gap-2 rounded-lg bg-[#8cc63f] px-8 py-4 text-center font-bold text-white transition-all hover:bg-[#9bd946] active:translate-y-[2px] active:border-b-0 border-b-[4px] border-[#5a8029] shadow-lg uppercase tracking-wider"
           >
-            PLAY NOW <span className="text-lg">›</span>
+            PLAY NOW
           </a>
           <Link href={`/reviews/${partner.id}`} className="text-center text-sm font-medium text-foreground/40 hover:text-foreground transition-colors">
             Read Review
@@ -142,7 +142,7 @@ const BrandCard = ({ partner, order, isMobile: isMobileDevice }: BrandCardProps)
         {/* Top (2 columns) */}
         <div className="flex items-center gap-4 p-4 border-b border-border/50">
           {/* Left: Logo */}
-          <div className="relative h-28 w-44 flex-shrink-0 overflow-hidden rounded-lg bg-black p-3">
+          <div className="relative h-28 w-44 flex-shrink-0 overflow-hidden rounded-lg bg-[#25061b] p-3">
             <img
               src={getImageUrl(partner.logo)}
               alt={partner.name}
@@ -166,7 +166,7 @@ const BrandCard = ({ partner, order, isMobile: isMobileDevice }: BrandCardProps)
         </div>
 
         {/* Bottom */}
-        <div className="p-4 bg-background/30">
+        <div className="p-4 bg-black/20">
           <div className="mb-3">
             <div className="text-[10px] font-medium text-foreground/40 uppercase tracking-wider mb-0.5">Bonus Offer</div>
             <div className="text-base font-bold text-foreground leading-snug">{bonusText}</div>
@@ -181,9 +181,9 @@ const BrandCard = ({ partner, order, isMobile: isMobileDevice }: BrandCardProps)
               target="_blank"
               rel="noopener noreferrer"
               onClick={handleCtaClick}
-              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-[#800000] px-6 py-4 text-center text-sm font-bold text-[#00FFFF] shadow-lg outline outline-2 outline-[#00FFFF]"
+              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-[#8cc63f] px-6 py-3 text-center text-sm font-bold text-white transition-all hover:bg-[#9bd946] active:translate-y-[2px] active:border-b-0 border-b-[4px] border-[#5a8029] shadow-lg uppercase tracking-wider"
             >
-              CLAIM NOW 🎁
+              PLAY NOW
             </a>
           </div>
         </div>
