@@ -15,8 +15,8 @@ const inter = Inter({ subsets: ["latin"] });
 export const revalidate = 0;
 
 export const metadata: Metadata = {
-  title: "UKSpinFast | Top Online Casino Reviews",
-  description: "Find the best online casinos with top bonuses and secure gameplay.",
+  title: "BestUKCasinosHub | Leading Online Casino Reviews",
+  description: "Discover the top-rated online casinos with premium bonuses and verified security.",
 };
 
 export default function RootLayout({

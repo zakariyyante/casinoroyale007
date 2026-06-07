@@ -3,33 +3,33 @@ export const dynamic = "force-dynamic";
 export default function TermsAndConditions() {
   return (
     <div className="container mx-auto px-4 py-20">
-      <h1 className="text-4xl font-bold mb-8">User <span className="text-primary">Agreement</span></h1>
+      <h1 className="text-4xl font-bold mb-8">Terms of <span className="text-primary">Service</span></h1>
       <div className="max-w-4xl prose prose-invert">
-        <p className="text-sm text-foreground/50 mb-8">Last Revised: June 2026</p>
+        <p className="text-sm text-foreground/50 mb-8">Last Updated: June 2026</p>
         
-        <h2 className="text-2xl font-bold mb-4">1. Agreement to Terms</h2>
+        <h2 className="text-2xl font-bold mb-4">1. Acceptance of Agreement</h2>
         <p className="mb-6">
-          By accessing and navigating realukcasino.com, you acknowledge and agree to abide by these Terms and Conditions. If you do not agree with any part of these provisions, we ask that you stop using our website immediately.
+          By using BestUKCasinosHub.com, you agree to comply with and be bound by these Terms and Conditions. If you disagree with any portion of these terms, please discontinue your use of our site immediately.
         </p>
 
-        <h2 className="text-2xl font-bold mb-4">2. Minimum Age Requirement</h2>
+        <h2 className="text-2xl font-bold mb-4">2. Eligibility & Age Restriction</h2>
         <p className="mb-6">
-          This website is exclusively for use by individuals who are at least 18 years old. By proceeding, you verify that you fulfill this age criteria. We adhere strictly to all relevant gambling legislation and rules.
+          This site is intended solely for individuals aged 18 and older. By continuing, you confirm that you meet this age requirement. We strictly follow all applicable gambling laws and regulations.
         </p>
 
-        <h2 className="text-2xl font-bold mb-4">3. Affiliate Relationship</h2>
+        <h2 className="text-2xl font-bold mb-4">3. Affiliate Disclosure</h2>
         <p className="mb-6">
-          realukcasino.com functions as an affiliate marketing site. We may receive a referral fee from the casino operators showcased on our platform when you sign up using our provided links. This process involves no additional charges for you.
+          BestUKCasinosHub.com operates as an affiliate platform. We may earn a commission from casino operators featured on our site when you register through our links. This does not result in any extra cost to you.
         </p>
 
-        <h2 className="text-2xl font-bold mb-4">4. Information Only</h2>
+        <h2 className="text-2xl font-bold mb-4">4. Informational Purpose Only</h2>
         <p className="mb-6">
-          We are not a gambling operator and do not offer betting services directly. Our site serves as a platform for information and reviews. Any wagering you perform takes place on external websites, where you will be governed by their specific terms and conditions.
+          We are not a gambling operator and do not provide betting services directly. Our platform is for informational and review purposes only. Any gambling activity occurs on third-party sites, subject to their own terms and conditions.
         </p>
 
-        <h2 className="text-2xl font-bold mb-4">5. Liability Disclaimer</h2>
+        <h2 className="text-2xl font-bold mb-4">5. Limitation of Liability</h2>
         <p className="mb-6">
-          While we aim to offer precise information, we cannot ensure that all content on our site is entirely complete or correct. We hold no responsibility for any financial losses you may experience while betting on external platforms.
+          While we strive for accuracy, we cannot guarantee that all information on our site is complete or error-free. We are not responsible for any financial losses incurred while playing on external platforms.
         </p>
       </div>
     </div>

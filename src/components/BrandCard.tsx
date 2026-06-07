@@ -76,115 +76,101 @@ const BrandCard = ({ partner, order, isMobile: isMobileDevice }: BrandCardProps)
   const bonusText = partner.isBonusTextOverridden ? partner.overrideBonusText : partner.bonusText;
 
   return (
-    <div className="group relative mb-4 overflow-hidden rounded-2xl border border-border bg-[#25061b] transition-all hover:border-primary/50 hover:shadow-[0_0_20px_rgba(234,179,8,0.1)]">
+    <div className="group relative mb-4 overflow-hidden rounded-2xl border border-[#2e3a5c] bg-[#1e2337] transition-all hover:border-primary/50 hover:shadow-[0_0_20px_rgba(234,179,8,0.1)]">
       {/* Desktop Layout */}
-      <div className="hidden md:flex items-center gap-6 p-6">
-        <div className="relative h-44 w-44 flex-shrink-0 overflow-hidden rounded-xl bg-[#25061b] p-4">
-          <img
-            src={getImageUrl(partner.logo)}
-            alt={partner.name}
-            className="h-full w-full object-contain"
-            onError={(e) => (e.currentTarget.src = "/placeholder.svg")}
-          />
-          <div className="absolute left-0 top-0 flex flex-col items-center justify-center bg-transparent p-2">
-            <div className="text-[10px] text-foreground/40 uppercase font-bold">POS.</div>
-            <div className="text-3xl font-black text-primary leading-none">{order}</div>
-            {order === 1 && <div className="text-[8px] text-primary uppercase font-bold mt-1">MAIS POPULAR</div>}
-          </div>
-        </div>
-
-        <div className="flex flex-grow flex-col gap-2">
-          <div className="my-2 rounded-lg bg-transparent p-0">
-            <div className="text-[10px] font-bold text-primary uppercase tracking-wider mb-1">WELCOME BONUS</div>
-            <div className="text-xl font-bold text-foreground">{bonusText}</div>
-          </div>
-          <div className="flex items-center gap-4">
-            {renderStars()}
-            <div className="flex items-baseline gap-2">
-              <span className="text-xl font-black text-foreground">{rating.toFixed(1)}/10</span>
-              <div className="text-[10px] text-foreground/40">5926 reviews</div>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-4 mt-2">
-            <div className="flex items-center gap-1.5 text-xs text-foreground/60">
-              <ShieldCheck size={16} className="text-accent" />
-              Licensed
-            </div>
-            <div className="flex items-center gap-1.5 text-xs text-foreground/60">
-              <Zap size={16} className="text-primary" />
-              Fast Payouts
-            </div>
-            <div className="ml-auto text-xs text-foreground/40 italic">
-              *Min deposit £10. T&Cs apply.
-            </div>
-          </div>
-        </div>
-
-          <div className="flex flex-col gap-3 w-48">
-          <a
-            href={linkUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={handleCtaClick}
-            className="flex items-center justify-center gap-2 rounded-lg bg-[#8cc63f] px-8 py-4 text-center font-bold text-white transition-all hover:bg-[#9bd946] active:translate-y-[2px] active:border-b-0 border-b-[4px] border-[#5a8029] shadow-lg uppercase tracking-wider"
-          >
-            PLAY NOW
-          </a>
-          <Link href={`/reviews/${partner.id}`} className="text-center text-sm font-medium text-foreground/40 hover:text-foreground transition-colors">
-            Read Review
-          </Link>
-        </div>
-      </div>
-
-      {/* Mobile Layout (STRICT) */}
-      <div className="flex flex-col md:hidden">
-        {/* Top (2 columns) */}
-        <div className="flex items-center gap-4 p-4 border-b border-border/50">
-          {/* Left: Logo */}
-          <div className="relative h-28 w-44 flex-shrink-0 overflow-hidden rounded-lg bg-[#25061b] p-3">
+      <div className="hidden md:flex items-stretch">
+        {/* Left: Logo + Rating */}
+        <div className="flex flex-col items-center justify-center gap-3 w-1/2 flex-shrink-0 bg-[#161b2e] p-5">
+          <div className="relative w-full h-28 overflow-hidden rounded-xl bg-[#1a1f3a] p-3 flex items-center justify-center">
             <img
               src={getImageUrl(partner.logo)}
               alt={partner.name}
               className="h-full w-full object-contain"
               onError={(e) => (e.currentTarget.src = "/placeholder.svg")}
             />
-            <div className="absolute left-0 top-0 rounded-br-lg bg-primary px-2 py-0.5 text-[10px] font-bold text-primary-foreground">
+            <div className="absolute left-0 top-0 rounded-br-lg bg-primary px-2 py-0.5 text-[10px] font-bold text-black">
               #{order}
             </div>
           </div>
-
-          {/* Right: rating, stars, votes (flex col) */}
-          <div className="flex flex-col gap-1">
-            <h3 className="text-lg font-bold text-foreground leading-tight">{partner.name}</h3>
-            <div className="flex items-baseline gap-2">
-              <span className="text-xl font-black text-primary">{rating.toFixed(1)}</span>
-              {renderStars()}
-            </div>
-            <div className="text-[9px] text-foreground/40 uppercase tracking-widest">Verified User Votes</div>
+          <div className="flex flex-col items-center gap-1">
+            <span className="text-4xl font-black text-foreground leading-none">{rating.toFixed(1)}</span>
+            {renderStars()}
+            <div className="text-[10px] text-foreground/50 mt-1">Min. Deposit £10</div>
           </div>
         </div>
 
-        {/* Bottom */}
-        <div className="p-4 bg-black/20">
-          <div className="mb-3">
-            <div className="text-[10px] font-medium text-foreground/40 uppercase tracking-wider mb-0.5">Bonus Offer</div>
-            <div className="text-base font-bold text-foreground leading-snug">{bonusText}</div>
+        {/* Right: Bonus + CTA */}
+        <div className="flex flex-col justify-center gap-4 w-1/2 px-8 py-6">
+          <div>
+            <div className="text-[10px] font-bold text-primary uppercase tracking-wider mb-1">WELCOME BONUS</div>
+            <div className="text-2xl font-bold text-foreground leading-snug">{bonusText}</div>
           </div>
 
-          <div className="flex items-center justify-between gap-4">
-            <div className="text-[9px] text-foreground/40 italic">
-              *Min deposit £10. T&Cs apply.
+          <div className="flex items-center gap-4">
+            <div className="flex items-center gap-1.5 text-xs text-foreground/60">
+              <ShieldCheck size={14} className="text-accent" />
+              Licensed
             </div>
+            <div className="flex items-center gap-1.5 text-xs text-foreground/60">
+              <Zap size={14} className="text-primary" />
+              Fast Payouts
+            </div>
+          </div>
+
+          <div className="flex items-center gap-4">
             <a
               href={linkUrl}
               target="_blank"
               rel="noopener noreferrer"
               onClick={handleCtaClick}
-              className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-[#8cc63f] px-6 py-3 text-center text-sm font-bold text-white transition-all hover:bg-[#9bd946] active:translate-y-[2px] active:border-b-0 border-b-[4px] border-[#5a8029] shadow-lg uppercase tracking-wider"
+              className="flex items-center justify-center rounded-lg bg-[#c8a45a] px-10 py-3.5 text-center font-bold text-[#1a1200] transition-all hover:bg-[#d4b06a] active:translate-y-[2px] active:border-b-0 border-b-[4px] border-[#9a7a3a] shadow-lg uppercase tracking-wider text-sm"
             >
               PLAY NOW
             </a>
+            <Link href={`/reviews/${partner.id}`} className="text-sm font-medium text-foreground/40 hover:text-foreground transition-colors">
+              Read Review
+            </Link>
+          </div>
+        </div>
+      </div>
+
+      {/* Mobile Layout */}
+      <div className="flex md:hidden">
+        {/* Left: Logo + Rating stacked */}
+        <div className="flex flex-col items-center justify-center gap-2 w-1/2 flex-shrink-0 bg-[#161b2e] p-3">
+          <div className="relative w-full h-20 overflow-hidden rounded-lg bg-[#1a1f3a] p-2 flex items-center justify-center">
+            <img
+              src={getImageUrl(partner.logo)}
+              alt={partner.name}
+              className="h-full w-full object-contain"
+              onError={(e) => (e.currentTarget.src = "/placeholder.svg")}
+            />
+            <div className="absolute left-0 top-0 rounded-br-md bg-primary px-1.5 py-0.5 text-[9px] font-bold text-black">
+              #{order}
+            </div>
+          </div>
+          <span className="text-2xl font-black text-foreground leading-none">{rating.toFixed(1)}</span>
+          {renderStars()}
+          <div className="text-[9px] text-foreground/50 text-center">Min. £10</div>
+        </div>
+
+        {/* Right: Bonus + CTA */}
+        <div className="flex flex-col justify-center gap-3 w-1/2 px-4 py-4">
+          <div>
+            <div className="text-[9px] font-bold text-primary uppercase tracking-wider mb-0.5">WELCOME BONUS</div>
+            <div className="text-sm font-bold text-foreground leading-snug">{bonusText}</div>
+          </div>
+          <a
+            href={linkUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={handleCtaClick}
+            className="flex items-center justify-center rounded-lg bg-[#c8a45a] px-4 py-3 text-center text-sm font-bold text-[#1a1200] transition-all hover:bg-[#d4b06a] active:translate-y-[2px] active:border-b-0 border-b-[4px] border-[#9a7a3a] shadow-lg uppercase tracking-wider"
+          >
+            PLAY NOW
+          </a>
+          <div className="text-[8px] text-foreground/30 italic leading-tight">
+            *Min deposit £10. T&Cs apply.
           </div>
         </div>
       </div>

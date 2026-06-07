@@ -6,18 +6,18 @@ import { getCurrentYear } from "@/lib/utils";
 
 const Footer = () => {
   return (
-    <footer className="border-t border-border bg-panel py-12">
+    <footer className="border-t border-border bg-[#4a0047] py-12">
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
           <div className="flex flex-col gap-4">
             <Link href="/" className="flex items-center gap-3">
-              <img src="/realukcasino_icon_transparent.png" alt="realukcasino Logo" className="h-20 w-auto" />
-              <span className="text-3xl font-bold tracking-tighter text-foreground">
-                REALUKCASINO
+              <img src="/bestukcasinoshub_logo_transparent.png" alt="BestUKCasinosHub Logo" className="h-28 w-auto" />
+              <span className="text-3xl font-bold tracking-tighter text-foreground uppercase">
+                BestUKCasinosHub
               </span>
             </Link>
             <p className="text-sm text-foreground/60">
-              Your trusted source for premium online casino reviews and exclusive promotional offers. We only partner with fully licensed and regulated operators.
+              Your reliable resource for elite online casino evaluations and specialized bonus opportunities. We exclusively collaborate with fully authorized and regulated platforms.
             </p>
             <div className="flex items-center gap-2">
               <span className="rounded bg-red-600 px-2 py-1 text-xs font-bold text-white">18+</span>
@@ -46,10 +46,10 @@ const Footer = () => {
 
         <div className="mt-12 border-t border-border pt-8 text-center flex flex-col items-center gap-6">
           <p className="text-[10px] text-foreground/40">
-            We are not a gambling provider. All promotions are subject to terms and conditions. Strictly 18+.
+            We are not a gambling operator. All bonus offers are subject to specific terms and conditions. Strictly 18+.
           </p>
           <p className="text-xs text-foreground/40">
-          © {getCurrentYear()} realukcasino.com. All rights reserved. Gambling is strictly for individuals aged 18 and over.
+          © {getCurrentYear()} BestUKCasinosHub.com. All rights reserved. Gaming is strictly for individuals aged 18 and over.
         </p>
           <div className="flex flex-wrap justify-center gap-8 items-center grayscale opacity-50 hover:opacity-100 transition-opacity">
             <a href="https://www.begambleaware.org/" target="_blank" rel="noopener noreferrer" className="hover:grayscale-0 transition-all">

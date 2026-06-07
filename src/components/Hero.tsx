@@ -19,7 +19,7 @@ const Hero = ({ headText, headParagraph }: HeroProps) => {
       {/* Background Image */}
       <div className="absolute inset-0 z-0 opacity-10">
         <img 
-          src="/casino_theme_party.jpg" 
+          src="/casino_theme_bestukcasinoshub.png" 
           alt="Casino Theme background" 
           className="h-full w-full object-cover"
         />
