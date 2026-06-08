@@ -3,33 +3,33 @@ export const dynamic = "force-dynamic";
 export default function TermsAndConditions() {
   return (
     <div className="container mx-auto px-4 py-20">
-      <h1 className="text-4xl font-bold mb-8">Terms of <span className="text-primary">Service</span></h1>
+      <h1 className="text-4xl font-bold mb-8">Termos de <span className="text-primary">Serviço</span></h1>
       <div className="max-w-4xl prose prose-invert">
-        <p className="text-sm text-foreground/50 mb-8">Last Updated: June 2026</p>
+        <p className="text-sm text-foreground/50 mb-8">Última Atualização: Junho 2026</p>
         
-        <h2 className="text-2xl font-bold mb-4">1. Acceptance of Agreement</h2>
+        <h2 className="text-2xl font-bold mb-4">1. Aceitação do Acordo</h2>
         <p className="mb-6">
-          By using BestUKCasinosHub.com, you agree to comply with and be bound by these Terms and Conditions. If you disagree with any portion of these terms, please discontinue your use of our site immediately.
+          Ao utilizar o CasinoEscolha.com, concorda em cumprir e ficar vinculado por estes Termos e Condições. Caso discorde de qualquer parte destes termos, pedimos que cesse imediatamente a utilização do nosso site.
         </p>
 
-        <h2 className="text-2xl font-bold mb-4">2. Eligibility & Age Restriction</h2>
+        <h2 className="text-2xl font-bold mb-4">2. Elegibilidade e Restrição de Idade</h2>
         <p className="mb-6">
-          This site is intended solely for individuals aged 18 and older. By continuing, you confirm that you meet this age requirement. We strictly follow all applicable gambling laws and regulations.
+          Este site destina-se exclusivamente a indivíduos com 18 anos ou mais. Ao continuar, confirma que cumpre este requisito de idade. Seguimos rigorosamente todas as leis e regulamentos de jogo aplicáveis.
         </p>
 
-        <h2 className="text-2xl font-bold mb-4">3. Affiliate Disclosure</h2>
+        <h2 className="text-2xl font-bold mb-4">3. Divulgação de Afiliados</h2>
         <p className="mb-6">
-          BestUKCasinosHub.com operates as an affiliate platform. We may earn a commission from casino operators featured on our site when you register through our links. This does not result in any extra cost to you.
+          O CasinoEscolha.com opera como uma plataforma de afiliados. Podemos receber uma comissão dos operadores de cassino presentes no nosso site quando se regista através dos nossos links. Isto não resulta em qualquer custo adicional para si.
         </p>
 
-        <h2 className="text-2xl font-bold mb-4">4. Informational Purpose Only</h2>
+        <h2 className="text-2xl font-bold mb-4">4. Apenas para Fins Informativos</h2>
         <p className="mb-6">
-          We are not a gambling operator and do not provide betting services directly. Our platform is for informational and review purposes only. Any gambling activity occurs on third-party sites, subject to their own terms and conditions.
+          Não somos um operador de jogo e não fornecemos serviços de apostas diretamente. A nossa plataforma destina-se apenas a fins informativos e de avaliação. Qualquer atividade de jogo ocorre em sites de terceiros, sujeita aos respetivos termos e condições.
         </p>
 
-        <h2 className="text-2xl font-bold mb-4">5. Limitation of Liability</h2>
+        <h2 className="text-2xl font-bold mb-4">5. Limitação de Responsabilidade</h2>
         <p className="mb-6">
-          While we strive for accuracy, we cannot guarantee that all information on our site is complete or error-free. We are not responsible for any financial losses incurred while playing on external platforms.
+          Embora nos esforcemos pela precisão, não podemos garantir que todas as informações no nosso site estejam completas ou isentas de erros. Não nos responsabilizamos por quaisquer perdas financeiras incorridas durante o jogo em plataformas externas.
         </p>
       </div>
     </div>

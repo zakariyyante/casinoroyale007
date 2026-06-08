@@ -8,10 +8,10 @@ interface HeroProps {
 
 const Hero = ({ headText, headParagraph }: HeroProps) => {
   const badges = [
-    { icon: ShieldCheck, text: "Certified & Protected" },
-    { icon: Zap, text: "Same-Day Withdrawals" },
-    { icon: Lock, text: "Minimal Documentation" },
-    { icon: Eye, text: "Privacy-First Gaming" },
+    { icon: ShieldCheck, text: "Certificado & Protegido" },
+    { icon: Zap, text: "Levantamentos no Mesmo Dia" },
+    { icon: Lock, text: "Documentação Mínima" },
+    { icon: Eye, text: "Privacidade em Primeiro Lugar" },
   ];
 
   return (
@@ -27,7 +27,7 @@ const Hero = ({ headText, headParagraph }: HeroProps) => {
       <div className="absolute top-4 left-1/2 -translate-x-1/2 z-10">
         <div className="bg-gradient-to-r from-primary to-secondary px-4 py-1 rounded-md border border-primary/50 shadow-lg">
           <span className="text-[10px] font-bold text-white uppercase tracking-wider flex items-center gap-2">
-            <span className="bg-primary text-primary-foreground px-1 rounded text-[8px]">T</span> FEATURED REWARDS
+            <span className="bg-primary text-primary-foreground px-1 rounded text-[8px]">T</span> RECOMPENSAS EM DESTAQUE
           </span>
         </div>
       </div>
@@ -42,7 +42,7 @@ const Hero = ({ headText, headParagraph }: HeroProps) => {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75"></span>
               <span className="relative inline-flex h-2 w-2 rounded-full bg-primary"></span>
             </span>
-            Last updated: {getCurrentMonthName()} {getCurrentYear()}
+            Última atualização: {getCurrentMonthName()} {getCurrentYear()}
           </div>
           
           <h1 className="mb-6 text-4xl font-extrabold tracking-tight md:text-6xl">
@@ -51,10 +51,10 @@ const Hero = ({ headText, headParagraph }: HeroProps) => {
 
           <div className="flex flex-col gap-2 mb-8 text-sm font-medium text-foreground/80">
             <div className="flex items-center gap-2">
-              <span className="text-primary">✓</span> Licensed & Secure <span className="text-primary">✓</span> Fast Payouts
+              <span className="text-primary">✓</span> Licenciado & Seguro <span className="text-primary">✓</span> Pagamentos Rápidos
             </div>
             <div className="text-xs text-foreground/60">
-              +18. Play responsibly, gamble with moderation.
+              +18. Jogue com responsabilidade e moderação.
             </div>
           </div>
 

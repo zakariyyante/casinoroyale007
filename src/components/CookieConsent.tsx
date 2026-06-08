@@ -43,9 +43,9 @@ const CookieConsent = () => {
             <ShieldCheck size={28} />
           </div>
           <div className="flex-grow space-y-2 text-center md:text-left">
-            <h3 className="text-lg font-bold text-foreground">Privacy & Cookie Preferences</h3>
+            <h3 className="text-lg font-bold text-foreground">Preferências de Privacidade e Cookies</h3>
             <p className="text-sm text-foreground/60">
-              Our website utilizes cookies to improve your browsing experience and monitor site usage. By selecting "Accept All", you agree to our cookie policy as per Google Consent Mode V2 requirements.
+              O nosso site utiliza cookies para melhorar a sua experiência de navegação e monitorizar a utilização do site. Ao selecionar &quot;Aceitar Tudo&quot;, concorda com a nossa política de cookies de acordo com os requisitos do Google Consent Mode V2.
             </p>
           </div>
           <div className="flex w-full flex-col gap-3 md:w-auto md:flex-row">
@@ -53,13 +53,13 @@ const CookieConsent = () => {
               onClick={handleDecline}
               className="rounded-xl border border-border px-6 py-2.5 text-sm font-medium hover:bg-white/5"
             >
-              Decline
+              Recusar
             </button>
             <button
               onClick={handleAccept}
               className="rounded-xl bg-primary px-8 py-2.5 text-sm font-bold text-primary-foreground hover:opacity-90 neon-glow"
             >
-              Accept All
+              Aceitar Tudo
             </button>
           </div>
         </div>

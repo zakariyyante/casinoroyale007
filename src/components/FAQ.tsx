@@ -6,20 +6,20 @@ import { cn } from "@/lib/utils";
 
 const faqs = [
   {
-    question: "What is our method for rating online casinos?",
-    answer: "Our evaluation procedure is comprehensive and objective. We assess casinos by looking at their licensing, safety protocols, selection of games, bonus terms, speed of withdrawals, and the quality of their customer service. We only include platforms that satisfy our rigorous criteria.",
+    question: "Qual é o nosso método para avaliar cassinos online?",
+    answer: "O nosso processo de avaliação é abrangente e objetivo. Analisamos os cassinos com base no seu licenciamento, protocolos de segurança, seleção de jogos, condições dos bónus, velocidade dos levantamentos e qualidade do serviço ao cliente. Apenas incluímos plataformas que satisfazem os nossos critérios rigorosos.",
   },
   {
-    question: "Is it safe to play at these online casinos?",
-    answer: "Yes, every casino featured on our platform is completely licensed and overseen by regulatory bodies. This guarantees that they follow strict rules concerning player safety, fairness in gaming, and responsible betting.",
+    question: "É seguro jogar nestes cassinos online?",
+    answer: "Sim, todos os cassinos apresentados na nossa plataforma estão completamente licenciados e supervisionados por entidades reguladoras. Isso garante que seguem regras rigorosas relativas à segurança dos jogadores, equidade no jogo e apostas responsáveis.",
   },
   {
-    question: "How do I find the most suitable casino bonus?",
-    answer: "The ideal bonus varies based on how you like to play. Some users look for significant deposit matches, while others prefer bonus spins or minimal wagering conditions. We provide the essential details for each offer to assist you in making a knowledgeable decision.",
+    question: "Como encontro o bónus de cassino mais adequado para mim?",
+    answer: "O bónus ideal varia consoante o seu estilo de jogo. Alguns utilizadores procuram correspondências de depósito significativas, enquanto outros preferem rodadas bónus ou condições de apostas mínimas. Fornecemos os detalhes essenciais de cada oferta para o ajudar a tomar uma decisão informada.",
   },
   {
-    question: "Is mobile gaming supported?",
-    answer: "Definitely. Contemporary online casinos are designed specifically for mobile users. Most provide a smooth experience via your phone's browser, and many also offer specialized applications for both iOS and Android.",
+    question: "Os cassinos são compatíveis com dispositivos móveis?",
+    answer: "Definitivamente. Os cassinos online modernos são desenvolvidos especificamente para utilizadores móveis. A maioria oferece uma experiência fluida através do browser do seu telemóvel, e muitos disponibilizam também aplicações especializadas para iOS e Android.",
   },
 ];
 
@@ -30,7 +30,7 @@ const FAQ = () => {
     <section className="bg-panel/30 py-16">
       <div className="container mx-auto px-4">
         <h2 className="mb-12 text-center text-3xl font-bold md:text-4xl">
-          Frequently Asked <span className="text-primary">Questions</span>
+          Perguntas <span className="text-primary">Frequentes</span>
         </h2>
         <div className="mx-auto max-w-3xl space-y-4">
           {faqs.map((faq, index) => (

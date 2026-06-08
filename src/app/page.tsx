@@ -26,8 +26,8 @@ export default async function Home({
   return (
     <div className="flex flex-col">
       <Hero 
-        headText={landingPage?.headText || "Top-Rated UK Online Casinos — June 2026"} 
-        headParagraph={landingPage?.headParagraph || "Discover elite online gaming destinations with exceptional bonus offers."} 
+        headText={landingPage?.headText || "Os Melhores Cassinos Online do Reino Unido — Junho 2026"} 
+        headParagraph={landingPage?.headParagraph || "Descubra destinos de jogo online de elite com ofertas de bónus excecionais."} 
       />
 
       <section id="brands" className="bg-background py-8">
@@ -38,16 +38,16 @@ export default async function Home({
       <section className="py-20 bg-panel/20 border-y border-border">
         <div className="container mx-auto px-4">
           <div className="mb-16 text-center">
-            <h2 className="text-3xl font-bold md:text-5xl mb-4">Why Trust <span className="text-primary">BestUKCasinosHub</span>?</h2>
-            <p className="text-foreground/60 max-w-2xl mx-auto">We deliver objective, expert-led evaluations to ensure you find the most secure and lucrative gaming platforms available today.</p>
+            <h2 className="text-3xl font-bold md:text-5xl mb-4">Porque Confiar no <span className="text-primary">CasinoEscolha</span>?</h2>
+            <p className="text-foreground/60 max-w-2xl mx-auto">Fornecemos avaliações objetivas e lideradas por especialistas para garantir que encontra as plataformas de jogo mais seguras e rentáveis disponíveis hoje.</p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             {[
-              { icon: ShieldCheck, title: "Fully Regulated", desc: "Our featured casinos maintain strict compliance with industry safety standards." },
-              { icon: Zap, title: "Rapid Payouts", desc: "We prioritize sites that offer efficient and lightning-fast withdrawal processes." },
-              { icon: Award, title: "Elite Rewards", desc: "Unlock specialized promotions and high-tier bonuses curated for our community." },
-              { icon: Users, title: "Player Feedback", desc: "Real experiences from actual users to provide you with a transparent view." }
+              { icon: ShieldCheck, title: "Totalmente Regulamentado", desc: "Os cassinos que apresentamos mantêm uma conformidade rigorosa com os padrões de segurança do setor." },
+              { icon: Zap, title: "Pagamentos Rápidos", desc: "Priorizamos sites que oferecem processos de levantamento eficientes e ultrarrápidos." },
+              { icon: Award, title: "Recompensas de Elite", desc: "Desbloqueie promoções especializadas e bónus de alto nível criados para a nossa comunidade." },
+              { icon: Users, title: "Opinião dos Jogadores", desc: "Experiências reais de utilizadores para lhe proporcionar uma visão transparente e honesta." }
             ].map((item, i) => (
               <div key={i} className="flex flex-col items-center text-center p-6 rounded-2xl bg-panel border border-border hover:border-primary/30 transition-all">
                 <div className="mb-4 p-3 rounded-full bg-primary/10 text-primary">
@@ -65,19 +65,19 @@ export default async function Home({
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto prose prose-invert">
-            <h2 className="text-3xl font-bold mb-6">Your Definitive Resource for Premium Online Gaming</h2>
+            <h2 className="text-3xl font-bold mb-6">O Seu Guia Definitivo para o Jogo Online Premium</h2>
             <p className="mb-4">
-              Navigating the vast landscape of digital casinos can be overwhelming. At BestUKCasinosHub, we streamline your search by offering comprehensive insights and up-to-the-minute details on the industry's leading platforms.
+              Navegar no vasto universo dos cassinos digitais pode ser avassalador. No CasinoEscolha, simplificamos a sua pesquisa ao oferecer informações abrangentes e detalhes atualizados sobre as plataformas líderes do setor.
             </p>
-            <h3 className="text-2xl font-bold mb-4">What Defines a Top-Tier Online Casino?</h3>
+            <h3 className="text-2xl font-bold mb-4">O Que Define um Cassino Online de Topo?</h3>
             <ul className="list-disc pl-6 mb-6 space-y-2 text-foreground/80">
-              <li><strong>Licensing & Compliance:</strong> Always verify that a platform operates under a recognized and valid gaming authority.</li>
-              <li><strong>Extensive Game Library:</strong> Look for a diverse selection of slots, classic table games, and immersive live dealer options from premier software providers.</li>
-              <li><strong>Secure Financial Transactions:</strong> The best sites offer a variety of protected payment methods, including major cards, e-wallets, and direct transfers.</li>
-              <li><strong>Dedicated Customer Care:</strong> Access to 24/7 support through multiple channels is vital for a seamless user experience.</li>
+              <li><strong>Licenciamento e Conformidade:</strong> Verifique sempre se uma plataforma opera sob uma autoridade de jogo reconhecida e válida.</li>
+              <li><strong>Biblioteca de Jogos Extensa:</strong> Procure uma seleção diversificada de slots, jogos de mesa clássicos e opções de dealer ao vivo dos melhores fornecedores de software.</li>
+              <li><strong>Transações Financeiras Seguras:</strong> Os melhores sites oferecem uma variedade de métodos de pagamento protegidos, incluindo cartões principais, carteiras eletrónicas e transferências diretas.</li>
+              <li><strong>Apoio ao Cliente Dedicado:</strong> O acesso a suporte 24/7 através de múltiplos canais é fundamental para uma experiência de utilizador sem problemas.</li>
             </ul>
             <p>
-              Our dedicated team constantly monitors the market to ensure our recommendations remain accurate and beneficial. Whether you are a veteran player or a newcomer, we are committed to promoting a safe and responsible gaming environment.
+              A nossa equipa dedicada monitoriza constantemente o mercado para garantir que as nossas recomendações permanecem precisas e benéficas. Seja um jogador experiente ou um novato, estamos comprometidos a promover um ambiente de jogo seguro e responsável.
             </p>
           </div>
         </div>

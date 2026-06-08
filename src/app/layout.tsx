@@ -15,8 +15,8 @@ const inter = Inter({ subsets: ["latin"] });
 export const revalidate = 0;
 
 export const metadata: Metadata = {
-  title: "BestUKCasinosHub | Leading Online Casino Reviews",
-  description: "Discover the top-rated online casinos with premium bonuses and verified security.",
+  title: "CasinoEscolha | Avaliações dos Melhores Cassinos Online",
+  description: "Descubra os cassinos online mais bem avaliados com bónus premium e segurança verificada.",
 };
 
 export default function RootLayout({
@@ -25,7 +25,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="pt" className="dark">
       <head>
         <Script
           async
