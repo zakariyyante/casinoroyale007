@@ -15,8 +15,8 @@ const inter = Inter({ subsets: ["latin"] });
 export const revalidate = 0;
 
 export const metadata: Metadata = {
-  title: "CasinoEscolha | Avaliações dos Melhores Cassinos Online",
-  description: "Descubra os cassinos online mais bem avaliados com bónus premium e segurança verificada.",
+  title: "CasinoRoyale007 | Reviews of the Best Online Casinos",
+  description: "Discover the highest-rated online casinos with premium bonuses and verified security.",
 };
 
 export default function RootLayout({
@@ -25,7 +25,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt" className="dark">
+    <html lang="en" className="dark">
       <head>
         <Script
           async
@@ -42,15 +42,28 @@ export default function RootLayout({
           `}
         </Script>
       </head>
-      <body className={cn(inter.className, "min-h-screen flex flex-col bg-background text-foreground")}>
-        <Suspense fallback={null}>
-          <GclidTracker />
-        </Suspense>
-        <Header />
-        <main className="flex-grow">{children}</main>
-        <Footer />
-        <Analytics />
-        <SpeedInsights />
+      <body className={cn(inter.className, "min-h-screen flex flex-col text-foreground relative")}>
+        {/* Site-wide background */}
+        <div className="fixed inset-0 z-0 pointer-events-none">
+          <img
+            src="/casinoroyale_background.png"
+            alt=""
+            className="h-full w-full object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-[#080e1f]/88" />
+        </div>
+
+        {/* Content */}
+        <div className="relative z-10 flex flex-col min-h-screen">
+          <Suspense fallback={null}>
+            <GclidTracker />
+          </Suspense>
+          <Header />
+          <main className="flex-grow">{children}</main>
+          <Footer />
+          <Analytics />
+          <SpeedInsights />
+        </div>
       </body>
     </html>
   );

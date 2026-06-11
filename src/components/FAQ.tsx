@@ -6,20 +6,20 @@ import { cn } from "@/lib/utils";
 
 const faqs = [
   {
-    question: "Qual é o nosso método para avaliar cassinos online?",
-    answer: "O nosso processo de avaliação é abrangente e objetivo. Analisamos os cassinos com base no seu licenciamento, protocolos de segurança, seleção de jogos, condições dos bónus, velocidade dos levantamentos e qualidade do serviço ao cliente. Apenas incluímos plataformas que satisfazem os nossos critérios rigorosos.",
+    question: "What goes into a CasinoRoyale007 review?",
+    answer: "We don't just skim the surface. Every casino we cover is tested hands-on — we check the licence validity, run through the games lobby, test withdrawals, read the bonus T&Cs in full and contact customer support ourselves. If a site doesn't hold up, it doesn't make our list.",
   },
   {
-    question: "É seguro jogar nestes cassinos online?",
-    answer: "Sim, todos os cassinos apresentados na nossa plataforma estão completamente licenciados e supervisionados por entidades reguladoras. Isso garante que seguem regras rigorosas relativas à segurança dos jogadores, equidade no jogo e apostas responsáveis.",
+    question: "Can I trust the casinos you recommend?",
+    answer: "Every operator on this site holds a valid licence from a recognised gambling authority. That means they are legally required to protect player funds, run fair games and offer responsible gambling tools. We re-verify compliance on a rolling basis, not just at launch.",
   },
   {
-    question: "Como encontro o bónus de cassino mais adequado para mim?",
-    answer: "O bónus ideal varia consoante o seu estilo de jogo. Alguns utilizadores procuram correspondências de depósito significativas, enquanto outros preferem rodadas bónus ou condições de apostas mínimas. Fornecemos os detalhes essenciais de cada oferta para o ajudar a tomar uma decisão informada.",
+    question: "Which bonus should I go for?",
+    answer: "It depends on how you play. High-volume players tend to get more value from deposit match bonuses, while casual players often find free spins offers simpler to clear. Our listings highlight the key terms — wagering requirements, expiry dates and game restrictions — so you can compare like for like before committing.",
   },
   {
-    question: "Os cassinos são compatíveis com dispositivos móveis?",
-    answer: "Definitivamente. Os cassinos online modernos são desenvolvidos especificamente para utilizadores móveis. A maioria oferece uma experiência fluida através do browser do seu telemóvel, e muitos disponibilizam também aplicações especializadas para iOS e Android.",
+    question: "Do these casinos work on mobile?",
+    answer: "Yes, every site we feature runs smoothly on mobile. We specifically test on both iOS and Android during our review process. Whether you prefer playing through a browser or a dedicated app, the experience should be just as polished as desktop.",
   },
 ];
 
@@ -30,7 +30,7 @@ const FAQ = () => {
     <section className="bg-panel/30 py-16">
       <div className="container mx-auto px-4">
         <h2 className="mb-12 text-center text-3xl font-bold md:text-4xl">
-          Perguntas <span className="text-primary">Frequentes</span>
+          Frequently Asked <span className="text-primary">Questions</span>
         </h2>
         <div className="mx-auto max-w-3xl space-y-4">
           {faqs.map((faq, index) => (

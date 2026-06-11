@@ -9,18 +9,18 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navLinks = [
-    { name: "Início", href: "/" },
-    { name: "Sobre Nós", href: "/about-us" },
-    { name: "Contacte-nos", href: "/contact-us" },
-    { name: "Termos", href: "/terms-and-conditions" },
-    { name: "Privacidade", href: "/privacy-policy" },
+    { name: "Home", href: "/" },
+    { name: "About Us", href: "/about-us" },
+    { name: "Contact Us", href: "/contact-us" },
+    { name: "Terms", href: "/terms-and-conditions" },
+    { name: "Privacy", href: "/privacy-policy" },
   ];
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border bg-background/80 backdrop-blur-md">
       <div className="container mx-auto flex h-32 items-center justify-between px-4">
         <Link href="/" className="flex items-center">
-          <img src="/casinoescolha_logo_transparent.png" alt="CasinoEscolha Logo" className="h-32 w-auto" />
+          <img src="/casinoroyale007_logo_transparent.png" alt="CasinoRoyale007 Logo" className="h-32 w-auto" />
         </Link>
 
         {/* Desktop Nav */}

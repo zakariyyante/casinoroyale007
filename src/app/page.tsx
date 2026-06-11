@@ -26,28 +26,28 @@ export default async function Home({
   return (
     <div className="flex flex-col">
       <Hero 
-        headText={landingPage?.headText || "Os Melhores Cassinos Online do Reino Unido — Junho 2026"} 
-        headParagraph={landingPage?.headParagraph || "Descubra destinos de jogo online de elite com ofertas de bónus excecionais."} 
+        headText={landingPage?.headText || "The Royal Choice of UK Online Casinos — June 2026"} 
+        headParagraph={landingPage?.headParagraph || "Discover elite online gaming destinations with exceptional bonus offers."} 
       />
 
       <section id="brands" className="bg-background py-8">
         <BrandList partners={brands} isMobile={isMobile} />
       </section>
 
-      {/* Unique UI Section - Why Choose Us */}
+      {/* Why Choose Us */}
       <section className="py-20 bg-panel/20 border-y border-border">
         <div className="container mx-auto px-4">
           <div className="mb-16 text-center">
-            <h2 className="text-3xl font-bold md:text-5xl mb-4">Porque Confiar no <span className="text-primary">CasinoEscolha</span>?</h2>
-            <p className="text-foreground/60 max-w-2xl mx-auto">Fornecemos avaliações objetivas e lideradas por especialistas para garantir que encontra as plataformas de jogo mais seguras e rentáveis disponíveis hoje.</p>
+            <h2 className="text-3xl font-bold md:text-5xl mb-4">Why Trust <span className="text-primary">CasinoRoyale007</span>?</h2>
+            <p className="text-foreground/60 max-w-2xl mx-auto">We provide objective, expert-led reviews to ensure you find the safest and most rewarding gaming platforms available today.</p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             {[
-              { icon: ShieldCheck, title: "Totalmente Regulamentado", desc: "Os cassinos que apresentamos mantêm uma conformidade rigorosa com os padrões de segurança do setor." },
-              { icon: Zap, title: "Pagamentos Rápidos", desc: "Priorizamos sites que oferecem processos de levantamento eficientes e ultrarrápidos." },
-              { icon: Award, title: "Recompensas de Elite", desc: "Desbloqueie promoções especializadas e bónus de alto nível criados para a nossa comunidade." },
-              { icon: Users, title: "Opinião dos Jogadores", desc: "Experiências reais de utilizadores para lhe proporcionar uma visão transparente e honesta." }
+              { icon: ShieldCheck, title: "Fully Regulated", desc: "The casinos we feature maintain strict compliance with industry security standards." },
+              { icon: Zap, title: "Fast Payments", desc: "We prioritise sites that offer efficient and ultra-fast withdrawal processes." },
+              { icon: Award, title: "Elite Rewards", desc: "Unlock specialist promotions and top-tier bonuses created for our community." },
+              { icon: Users, title: "Player Reviews", desc: "Real user experiences to give you a transparent and honest insight." }
             ].map((item, i) => (
               <div key={i} className="flex flex-col items-center text-center p-6 rounded-2xl bg-panel border border-border hover:border-primary/30 transition-all">
                 <div className="mb-4 p-3 rounded-full bg-primary/10 text-primary">
@@ -61,23 +61,23 @@ export default async function Home({
         </div>
       </section>
 
-      {/* Large Content Section */}
+      {/* Content Section */}
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto prose prose-invert">
-            <h2 className="text-3xl font-bold mb-6">O Seu Guia Definitivo para o Jogo Online Premium</h2>
+            <h2 className="text-3xl font-bold mb-6">How to Pick the Right Online Casino in 2026</h2>
             <p className="mb-4">
-              Navegar no vasto universo dos cassinos digitais pode ser avassalador. No CasinoEscolha, simplificamos a sua pesquisa ao oferecer informações abrangentes e detalhes atualizados sobre as plataformas líderes do setor.
+              With hundreds of platforms competing for your attention, choosing where to play has never been more complex. At CasinoRoyale007, we cut through the noise — independently testing every site so you can focus on what actually matters: playing with confidence.
             </p>
-            <h3 className="text-2xl font-bold mb-4">O Que Define um Cassino Online de Topo?</h3>
+            <h3 className="text-2xl font-bold mb-4">The Four Things That Separate Good Casinos from Great Ones</h3>
             <ul className="list-disc pl-6 mb-6 space-y-2 text-foreground/80">
-              <li><strong>Licenciamento e Conformidade:</strong> Verifique sempre se uma plataforma opera sob uma autoridade de jogo reconhecida e válida.</li>
-              <li><strong>Biblioteca de Jogos Extensa:</strong> Procure uma seleção diversificada de slots, jogos de mesa clássicos e opções de dealer ao vivo dos melhores fornecedores de software.</li>
-              <li><strong>Transações Financeiras Seguras:</strong> Os melhores sites oferecem uma variedade de métodos de pagamento protegidos, incluindo cartões principais, carteiras eletrónicas e transferências diretas.</li>
-              <li><strong>Apoio ao Cliente Dedicado:</strong> O acesso a suporte 24/7 através de múltiplos canais é fundamental para uma experiência de utilizador sem problemas.</li>
+              <li><strong>A Legitimate Licence:</strong> Every site we recommend holds a current licence from a recognised authority. No licence, no listing — full stop.</li>
+              <li><strong>Games Worth Playing:</strong> We look for a broad catalogue of slots, table games and live dealer titles from proven software studios, not just quantity.</li>
+              <li><strong>Fast, Flexible Payments:</strong> Top-tier casinos process withdrawals quickly and support the methods players actually use — cards, e-wallets and bank transfers.</li>
+              <li><strong>Real Support, Not Bots:</strong> Genuine 24/7 assistance across live chat, email and phone separates the professionals from the rest.</li>
             </ul>
             <p>
-              A nossa equipa dedicada monitoriza constantemente o mercado para garantir que as nossas recomendações permanecem precisas e benéficas. Seja um jogador experiente ou um novato, estamos comprometidos a promover um ambiente de jogo seguro e responsável.
+              We refresh our rankings regularly as offers and operators evolve. Bookmark this page and check back — our team is always working to make sure you have the most current intelligence before you deposit a penny.
             </p>
           </div>
         </div>
